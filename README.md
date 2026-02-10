@@ -16,3 +16,5 @@ If you are developing a production application, we recommend using TypeScript wi
 Players can hold dice they want to keep and continue rolling the rest, using strategy and a bit of luck to reach the final state. The game ends when all dice show the same value, marking a win.
 
 [You can Play the Game Via this Link!](https://tenzies-five-rust.vercel.app/)
+
+![Game Preview](public/preview.png)
